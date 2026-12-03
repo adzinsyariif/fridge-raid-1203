@@ -2,14 +2,14 @@ import os
 
 TEXT = """Fridge-Raid Protein Scramble on Toast
 
-Ingredients (1 serving): 3 eggs; 80g frozen mixed veg; 1 slice bread; 60g plain yogurt; 1 tsp oil; 1 tsp soy sauce; salt and black pepper.
+Ingredients (1 serving): 3 large eggs; 80g frozen mixed veg; 1 thick slice of bread; 60g plain yogurt; 1 tsp oil; 1 tsp soy sauce; salt, black pepper, pinch of chili flakes.
 
 Steps:
-1. Toast the bread and set aside.
-2. Heat oil in a pan on medium-high; fry the frozen veg 3 minutes until hot and dry.
-3. Beat the eggs with a pinch of salt; pour over the veg.
-4. Scramble gently 2 minutes until just set but still soft.
-5. Pile onto the toast, dollop the yogurt on top, finish with soy sauce and pepper.
+1. Toast the bread.
+2. Heat oil on medium-high; fry frozen veg 3 minutes until hot and dry.
+3. Beat eggs loosely with a fork and a pinch of salt; pour over veg.
+4. Scramble gently 2 minutes until just set and glossy.
+5. Pile onto toast, spoon cold yogurt on top, finish with soy sauce, pepper and chili flakes.
 
 Protein: about 26g per serving. Total time: 8 minutes, one pan."""
 
